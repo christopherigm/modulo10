@@ -1,0 +1,20 @@
+{
+    "name": "christopher/modulo10",
+    "description": "app del modulo 10",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Christopher\\Modulo10\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Christopher Guzman",
+            "email": "christopher.guzman.monsalvo@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "psy/psysh": "^0.12.24"
+    }
+}
