@@ -9,11 +9,11 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
 
 $nombre = trim($_POST['nombre'] ?? '');
 
-// Letras (con acentos y ñ) y espacios entre palabras
+// Letras (con acentos y n) y espacios entre palabras
 $valido = $nombre !== '' && preg_match('/^\p{L}+(?: \p{L}+)*$/u', $nombre) === 1;
 
 if (!$valido) {
-    $_SESSION['error']  = 'El nombre no es válido.';
+    $_SESSION['error']  = 'El nombre no es valido.';
     $_SESSION['previo'] = $nombre;
     header('Location: form.php');
     exit;

@@ -9,7 +9,6 @@
 *.key
 *.pem
 
-# Logs, caché y temporales
 *.log
 *.cache
 /storage/logs/

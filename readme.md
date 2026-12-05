@@ -1,6 +1,6 @@
-# Módulo 10
+# Modulo 10
 
-Proyecto de práctica en PHP que implementa el ambiente de trabajo se levanta con Docker Compose (servidor web PHP, PostgreSQL y Mailpit):
+Proyecto de practica en PHP que implementa el ambiente de trabajo se levanta con Docker Compose (servidor web PHP, PostgreSQL y Mailpit):
 
 ```bash
 docker compose up -d

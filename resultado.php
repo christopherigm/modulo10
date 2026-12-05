@@ -1,7 +1,7 @@
 <?php
 session_start();
 
-// Sin nombre en sesión (acceso directo): regresar al formulario
+// Sin nombre en sesion (acceso directo): regresar al formulario
 if (empty($_SESSION['nombre'])) {
     header('Location: form.php');
     exit;
